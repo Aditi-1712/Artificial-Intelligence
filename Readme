@@ -1,0 +1,25 @@
+# Wumpus World
+
+`wumpusWorld.py` is a Python implementation of the Wumpus World, a grid-based environment used to illustrate various concepts in artificial intelligence, particularly logic-based agents and reinforcement learning. The world contains pits, a Wumpus monster, and a piece of gold. The agent must navigate the world, avoiding pits and the Wumpus, while trying to find the gold and exit safely.
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Usage](#usage)
+- [Classes and Methods](#classes-and-methods)
+  - [WumpusWorld](#wumpusworld)
+  - [PrintSensors](#printsensors)
+  - [NaiveAgent](#naiveagent)
+- [Example](#example)
+- [License](#license)
+
+## Installation
+
+To run `wumpusWorld.py`, you need to have Python 3 installed on your system. You can download it from the official [Python website](https://www.python.org/).
+
+## Usage
+
+To execute the program, open your terminal or command prompt and navigate to the directory containing `wumpusWorld.py`. Then run the following command:
+
+```sh
+python3 wumpusWorld.py
